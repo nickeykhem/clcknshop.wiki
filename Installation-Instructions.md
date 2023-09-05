@@ -21,7 +21,7 @@ COMMAND `composer update`
 
 Step 3: Change permission some folders like tmp , logs etc.
 COMMAND
-```
+```php
 chmod -R 0777 tmp logs webroot/contents webroot/themestore
 ```
 Step 4: Open phpmyadmin or any other mysql management panel to create a database say example `clcknshop`
@@ -32,7 +32,7 @@ Step 6: Open config file `config/clcnshop.php`
 
 Step 7: Change clcknshop config strings as follows
 
-```
+```php
 define('ADMIN_DOMAIN','clckn.shop'); 
 #Put your main domain name here in place of clckn.shop.
 
@@ -54,7 +54,7 @@ Make some changes in server configuration file.
 
 For apache see configurations below
 
-```
+```php
 <VirtualHost 209.127.124.3:80>
 	    ServerAdmin webmaster@dummy-host.example.com
 	    DocumentRoot /var/www/html/clcnknshop/webroot
@@ -85,7 +85,7 @@ For apache see configurations below
 
 For Nginx see configurations below
 
-```
+```php
 server {
         #Replace all of domain by your domain won domain name.
 	    server_name  *.clckn.shop clckn.shop www.clckn.shop;
