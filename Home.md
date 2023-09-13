@@ -12,6 +12,7 @@ Before you install make sure your server meets the following requirements:
 * Ctype PHP Extension
 * JSON PHP Extension
 * PHP GD Extension
+
 Please follow the instructions below to install the php script.
 Step 1: Unzip the downloaded project zip to your web hosting folder.
 Say example `/var/www/html/clcknshop `
